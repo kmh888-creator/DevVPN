@@ -1,0 +1,234 @@
+{
+  "port": 26501,
+  "groups": [
+    {
+      "id": "steam-community",
+      "name": "Steam 社区",
+      "description": "steamcommunity.com 主站（讨论区 / 市场 / 个人资料）",
+      "domains": ["steamcommunity.com", "www.steamcommunity.com"],
+      "upstream": ""
+    },
+    {
+      "id": "steam-store",
+      "name": "Steam 商店",
+      "description": "store.steampowered.com / api.steampowered.com",
+      "domains": ["store.steampowered.com", "api.steampowered.com"],
+      "upstream": ""
+    },
+    {
+      "id": "steam-media",
+      "name": "Steam 媒体",
+      "description": "media.steampowered.com 游戏宣传素材",
+      "domains": ["media.steampowered.com"],
+      "upstream": ""
+    },
+    {
+      "id": "steam-image",
+      "name": "Steam 图床",
+      "description": "steamcdn / steamuserimages / steamstatic CDN 截图与头像",
+      "domains": [
+        "steamcdn-a.akamaihd.net",
+        "steamuserimages-a.akamaihd.net",
+        "cdn.akamai.steamstatic.com"
+      ],
+      "upstream": ""
+    },
+    {
+      "id": "steam-chat",
+      "name": "Steam 聊天",
+      "description": "steam-chat.com 好友聊天服务",
+      "domains": ["steam-chat.com"],
+      "upstream": ""
+    },
+    {
+      "id": "discord",
+      "name": "Discord",
+      "description": "discordapp.com 主站 / CDN / 子域",
+      "domains": [
+        "discordapp.com",
+        "support.discordapp.com",
+        "url9177.discordapp.com",
+        "canary-api.discordapp.com",
+        "cdn-ptb.discordapp.com",
+        "ptb.discordapp.com",
+        "status.discordapp.com",
+        "cdn-canary.discordapp.com",
+        "cdn.discordapp.com",
+        "streamkit.discordapp.com",
+        "i18n.discordapp.com",
+        "url9624.discordapp.com",
+        "url7195.discordapp.com",
+        "merch.discordapp.com",
+        "printer.discordapp.com",
+        "canary.discordapp.com",
+        "apps.discordapp.com",
+        "pax.discordapp.com",
+        "dl.discordapp.net",
+        "media.discordapp.net",
+        "images-ext-2.discordapp.net",
+        "images-ext-1.discordapp.net"
+      ],
+      "upstream": ""
+    },
+    {
+      "id": "twitch-chat",
+      "name": "Twitch 聊天",
+      "description": "irc-ws.chat.twitch.tv 弹幕 WebSocket",
+      "domains": ["irc-ws.chat.twitch.tv", "irc-ws-r.chat.twitch.tv"],
+      "upstream": ""
+    },
+    {
+      "id": "twitch",
+      "name": "Twitch 直播",
+      "description": "twitch.tv 全站与 API / 播放器 / 弹幕",
+      "domains": [
+        "twitch.tv",
+        "www.twitch.tv",
+        "m.twitch.tv",
+        "app.twitch.tv",
+        "music.twitch.tv",
+        "badges.twitch.tv",
+        "blog.twitch.tv",
+        "inspector.twitch.tv",
+        "stream.twitch.tv",
+        "dev.twitch.tv",
+        "clips.twitch.tv",
+        "spade.twitch.tv",
+        "gql.twitch.tv",
+        "vod-secure.twitch.tv",
+        "vod-storyboards.twitch.tv",
+        "trowel.twitch.tv",
+        "countess.twitch.tv",
+        "extension-files.twitch.tv",
+        "vod-metro.twitch.tv",
+        "pubster.twitch.tv",
+        "help.twitch.tv",
+        "passport.twitch.tv",
+        "id.twitch.tv",
+        "link.twitch.tv",
+        "id-cdn.twitch.tv",
+        "player.twitch.tv",
+        "api.twitch.tv",
+        "cvp.twitch.tv",
+        "clips-media-assets2.twitch.tv",
+        "client-event-reporter.twitch.tv",
+        "gds-vhs-drops-campaign-images.twitch.tv",
+        "us-west-2.uploads-regional.twitch.tv",
+        "assets.help.twitch.tv",
+        "discuss.dev.twitch.tv",
+        "pubsub-edge.twitch.tv",
+        "irc-ws.chat.twitch.tv",
+        "irc-ws-r.chat.twitch.tv"
+      ],
+      "upstream": ""
+    },
+    {
+      "id": "origin-download",
+      "name": "Origin 下载",
+      "description": "origin-a.akamaihd.net 游戏下载 CDN",
+      "domains": ["origin-a.akamaihd.net"],
+      "upstream": ""
+    },
+    {
+      "id": "uplay-update",
+      "name": "Ubisoft 更新",
+      "description": "static3.cdn.ubi.com 育碧静态资源",
+      "domains": ["static3.cdn.ubi.com"],
+      "upstream": ""
+    },
+    {
+      "id": "google-recaptcha",
+      "name": "Google 人机验证",
+      "description": "www.google.com 验证码跳转 recaptcha.net",
+      "domains": ["www.google.com"],
+      "upstream": "https://www.recaptcha.net"
+    },
+    {
+      "id": "github-content",
+      "name": "GitHub 内容",
+      "description": "raw / 附件 / 头像 / 用户图片等 GitHub 静态资源",
+      "domains": [
+        "githubusercontent.com",
+        "raw.github.com",
+        "raw.githubusercontent.com",
+        "camo.githubusercontent.com",
+        "cloud.githubusercontent.com",
+        "avatars.githubusercontent.com",
+        "avatars0.githubusercontent.com",
+        "avatars1.githubusercontent.com",
+        "avatars2.githubusercontent.com",
+        "avatars3.githubusercontent.com",
+        "user-images.githubusercontent.com"
+      ],
+      "upstream": ""
+    },
+    {
+      "id": "github-gist",
+      "name": "GitHub Gist",
+      "description": "gist.github.com 代码片段",
+      "domains": ["gist.github.com"],
+      "upstream": ""
+    },
+    {
+      "id": "pixiv",
+      "name": "Pixiv 全站",
+      "description": "pixiv.net 主站 / 接口 / 账号",
+      "domains": [
+        "www.pixiv.net",
+        "touch.pixiv.net",
+        "source.pixiv.net",
+        "accounts.pixiv.net",
+        "imgaz.pixiv.net",
+        "app-api.pixiv.net",
+        "oauth.secure.pixiv.net",
+        "dic.pixiv.net",
+        "comic.pixiv.net",
+        "factory.pixiv.net",
+        "g-client-proxy.pixiv.net",
+        "sketch.pixiv.net",
+        "payment.pixiv.net",
+        "sensei.pixiv.net",
+        "novel.pixiv.net",
+        "ssl.pixiv.net",
+        "times.pixiv.net",
+        "recruit.pixiv.net",
+        "pixiv.net",
+        "p2.pixiv.net",
+        "matsuri.pixiv.net",
+        "m.pixiv.net",
+        "iracon.pixiv.net",
+        "inside.pixiv.net",
+        "i1.pixiv.net",
+        "help.pixiv.net",
+        "goods.pixiv.net",
+        "genepixiv.pr.pixiv.net",
+        "festa.pixiv.net",
+        "en.dic.pixiv.net",
+        "dev.pixiv.net",
+        "chat.pixiv.net",
+        "blog.pixiv.net",
+        "embed.pixiv.net",
+        "comic-api.pixiv.net",
+        "pay.pixiv.net"
+      ],
+      "upstream": ""
+    },
+    {
+      "id": "pixiv-image",
+      "name": "Pixiv 图床",
+      "description": "pximg.net 插画原图",
+      "domains": [
+        "pximg.net",
+        "i.pximg.net",
+        "s.pximg.net",
+        "img-sketch.pximg.net",
+        "source.pximg.net",
+        "booth.pximg.net",
+        "i-f.pximg.net",
+        "imp.pximg.net",
+        "public-img-comic.pximg.net"
+      ],
+      "upstream": ""
+    }
+  ]
+}
